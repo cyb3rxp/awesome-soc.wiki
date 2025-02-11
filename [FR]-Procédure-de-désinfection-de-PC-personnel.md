@@ -5,8 +5,7 @@
 - Actif ?
    - si pas actif : considérer la machine comme probablement infectée
 - A jour ? 
-
-- Forcer une mise à jour 
+   - Forcer une mise à jour 
 - Forcer un scan complet
 
 
@@ -14,40 +13,40 @@
 
 ### Machine "sensible"
 
-- Microsoft Safety Scanner
+- [Microsoft Safety Scanner](https://learn.microsoft.com/fr-fr/defender-endpoint/safety-scanner-download)
 
 
 ### Machine "standard"
 
-- Microsoft Safety Scanner
+- [Microsoft Safety Scanner](https://learn.microsoft.com/fr-fr/defender-endpoint/safety-scanner-download)
 
-- ESET Online Scanner
-- WithSecure Online Scanner
-- Sophos Scan & clean
+- [ESET Online Scanner](https://www.eset.com/fr/home/products/online-scanner/)
 
-- BitDefender (/!\ conflit avec AV déjà présent)
+- [WithSecure Online Scanner](https://www.f-secure.com/fr/online-scanner)
+
+- [Sophos Scan & clean](https://www.sophos.com/fr-fr/free-tools/virus-removal-tool)
 
 
 # Scan additionnel
 
 ## Scan de marqueurs
 
-- Faire un scan avec Thor Lite : https://www.nextron-systems.com/thor-lite/
+- Faire un scan avec [Thor Lite](https://www.nextron-systems.com/thor-lite/)
 
 
 # Scan hors ligne
 
-- Windows Defender Offline
+- [Windows Defender Offline](https://learn.microsoft.com/fr-fr/defender-endpoint/microsoft-defender-offline)
 
-- Avira ISO
+- [Avira Rescue System](https://support.avira.com/hc/fr/articles/360007776058-Cr%C3%A9er-et-utiliser-Avira-Rescue-System)
 
-- Kaspersky Rescue CD
+- [Kaspersky Rescue Disk](https://www.kaspersky.fr/downloads/free-rescue-disk)
 
 
 
 # Contrôle manuel sécurité
 
-- Suite Sysinternals : ProceXP, Autoruns, TCPView, et ProcMon
+- [Suite Sysinternals](https://learn.microsoft.com/fr-fr/sysinternals/downloads/sysinternals-suite) : ProceXP, Autoruns, TCPView, et ProcMon
 
 
 # Mise à jour 
@@ -66,17 +65,22 @@
  
 # Nettoyage des indésirables
 
-- ADWCleaner
+- [ADWCleaner](https://www.malwarebytes.com/fr/adwcleaner)
 
-- MalwareBytes
+- [MalwareBytes](https://www.malwarebytes.com/fr/solutions/virus-scanner)
   - /!\ Ne pas activer les protections temps réel
 
 
 # Nettoyage système 
 
-- cleanmgr
+- Touche Windows + X, puis lancer un Terminal en administrateur,
+ -  et taper : _cleanmgr_ 
+ - puis cocher toutes les cases et valider.
 
-- Windows 10/11 : "debloat"
+- Télécharger et exécuter [Ccleaner](https://www.ccleaner.com/fr-fr/ccleaner/download)
+
+- Windows 10/11 : utiliser un outil de type "Debloat"
+  - exemple  [Raphi.re Win11Debloat](https://beebom.com/how-debloat-windows-11-improve-performance/)
 
 
 
