@@ -1,5 +1,7 @@
 # Vérification antivirus et nettoyage
 
+/!\ A ne pas utiliser sur un PC entreprise / pro, sans l'accord préalable des équipes DSI/cyber ! 
+
 ## Avec l'AV déjà présent
 
 - Actif ?
