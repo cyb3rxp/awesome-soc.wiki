@@ -1,6 +1,6 @@
 # Vérification antivirus et nettoyage
 
-## AV présent 
+## Avec l'AV déjà présent
 
 - Actif ?
    - si pas actif : considérer la machine comme probablement infectée
@@ -9,14 +9,14 @@
 - Forcer un scan complet
 
 
-## AV complémentaire
+## Avec un AV complémentaire
 
-### Machine "sensible"
+### Si machine "sensible" (NB : pouvant contenir des fichiers/applis qui ont un caractère confidentiel)
 
 - [Microsoft Safety Scanner](https://learn.microsoft.com/fr-fr/defender-endpoint/safety-scanner-download)
 
 
-### Machine "standard"
+### Si machine "standard"
 
 - [Microsoft Safety Scanner](https://learn.microsoft.com/fr-fr/defender-endpoint/safety-scanner-download)
 
