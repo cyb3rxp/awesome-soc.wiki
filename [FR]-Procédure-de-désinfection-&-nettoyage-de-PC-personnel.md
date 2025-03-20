@@ -46,7 +46,7 @@
 
 
 
-# Contrôle manuel sécurité
+# Contrôle manuel sécurité [utilisateurs avancés]
 
 - [Suite Sysinternals](https://learn.microsoft.com/fr-fr/sysinternals/downloads/sysinternals-suite) : ProceXP, Autoruns, TCPView, et ProcMon
 
@@ -61,7 +61,8 @@
 ## Applications
 
 - Forcer Winget:
-  - winget upgrade --all
+  - ouvrir un CMD en admin local, puis taper :    
+`winget upgrade --all`
 
 
  
